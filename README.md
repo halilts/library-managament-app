@@ -41,5 +41,5 @@ dotnet build LibraryApp.csproj
 
 ## Veri ve güvenlik notu
 
-Bu proje eğitim amaçlı bir çalışmadır . Kullanıcı parolaları yerel metin dosyalarında açık biçimde saklanır; bu nedenle uygulamada gerçek parolalar veya kişisel bilgiler kullanılmamalıdır. `Data` klasörü ve içindeki çalışma kayıtları GitHub deposuna eklenmemelidir.
+Bu proje eğitim amaçlı bir çalışmadır. Kullanıcı parolaları yerel metin dosyalarında açık biçimde saklanır; bu nedenle uygulamada gerçek parolalar veya kişisel bilgiler kullanılmamalıdır. `Data` klasörü ve içindeki çalışma kayıtları GitHub deposuna eklenmemelidir.
 
